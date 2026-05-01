@@ -1,6 +1,6 @@
 {
   "name": "shadowtalk",
-  "image": "mcr.microsoft.com/devcontainers/rust:dev-1",
+  "image": "mcr.microsoft.com/devcontainers/rust:latest",
 
   "postCreateCommand": "rustup component add clippy rustfmt",
 
